@@ -23,6 +23,14 @@ struct SettingsView: View {
             Form {
                 instanceSection
 
+                Section("Usenet") {
+                    NavigationLink {
+                        UsenetView()
+                    } label: {
+                        Label("Spotweb & SABnzbd", systemImage: "arrow.down.circle")
+                    }
+                }
+
                 SettingsPreferencesSection()
                 SettingsDisplaySection()
                 SettingsAboutSection()

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 ### Added
+- Spotweb search and sending NZBs to SABnzbd from Settings > Usenet
+- SABnzbd queue and history management with device-local Keychain connections
 - Option to search right after adding a movie or series
 
 ### Fixed
